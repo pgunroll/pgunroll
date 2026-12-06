@@ -51,4 +51,4 @@ pgunroll undo
 Contributions are welcome! Feel free to open an issue or submit a pull request.
 
 ## License
-MIT © [pgunroll](https://github.com)
+MIT © [pgunroll](https://github.com/pgunroll/pgunroll)
